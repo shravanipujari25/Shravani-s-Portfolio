@@ -83,7 +83,7 @@ export const mySocials = [
 
 export const experiences = [
    {
-    date: "Augist 2025 - April 2026",
+    date: "August 2025 - April 2026",
     title: "Mern Stack Intern",
     job: "Codequell",
     contents: [
