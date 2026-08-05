@@ -29,18 +29,18 @@ const Contact = () => {
 
     try {
       console.log("From submitted:", formData);
-      await emailjs.send(
-        "service_tv9sqkd",
-        "template_813a1oj",
-        {
-          from_name: formData.name,
-          to_name: "Shravani",
-          from_email: formData.email,
-          to_email: "shravanipujari2513@gmail.com",
-          message: formData.message,
-        },
-        "ZK2npx-OL_qDUQlXZ"
-      );
+     await emailjs.send(
+  import.meta.env.VITE_EMAILJS_SERVICE_ID,
+  import.meta.env.VITE_EMAILJS_TEMPLATE_ID,
+  {
+    from_name: formData.name,
+    to_name: "Shravani",
+    from_email: formData.email,
+    to_email: "shravanipujari2513@gmail.com",
+    message: formData.message,
+  },
+  import.meta.env.VITE_EMAILJS_PUBLIC_KEY
+);
       setIsLoading(false);
       setFormData({ name: "", email: "", message: "" });
       showAlertMessage("success", "You message has been sent!");
