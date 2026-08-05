@@ -30,8 +30,8 @@ const Contact = () => {
     try {
       console.log("From submitted:", formData);
       await emailjs.send(
-        "service_79b0nyj",
-        "template_17us8im",
+        "service_tv9sqkd",
+        "template_813a1oj",
         {
           from_name: formData.name,
           to_name: "Shravani",
@@ -39,7 +39,7 @@ const Contact = () => {
           to_email: "shravanipujari2513@gmail.com",
           message: formData.message,
         },
-        "pn-Bw_mS1_QQdofuV"
+        "ZK2npx-OL_qDUQlXZ"
       );
       setIsLoading(false);
       setFormData({ name: "", email: "", message: "" });
