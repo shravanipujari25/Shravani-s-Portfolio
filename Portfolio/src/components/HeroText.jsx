@@ -91,7 +91,7 @@ const HeroText = () => {
             animate="visible"
             transition={{ delay: 1.8 }}
           >
-            Scalable Backend Systems
+           Backend Systems
           </motion.p>
         </div>
       </div>
