@@ -3,9 +3,11 @@ import ProjectDetails from "./ProjectDetails";
 
 const Project = ({
   title,
+  subtitle,
   description,
   subDescription,
   href,
+  liveHref,
   image,
   tags,
   setPreview,
@@ -38,11 +40,13 @@ const Project = ({
       {isHidden && (
         <ProjectDetails
           title={title}
+          subtitle={subtitle}
           description={description}
           subDescription={subDescription}
           image={image}
           tags={tags}
           href={href}
+          liveHref={liveHref}
           closeModal={() => setIsHidden(false)}
         />
       )}

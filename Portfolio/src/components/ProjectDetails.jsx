@@ -1,17 +1,19 @@
 import { motion } from "motion/react";
 const ProjectDetails = ({
   title,
+  subtitle,
   description,
   subDescription,
   image,
   tags,
   href,
+  liveHref,
   closeModal,
 }) => {
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center w-full h-full overflow-hidden backdrop-blur-sm">
       <motion.div
-        className="relative max-w-2xl border shadow-sm rounded-2xl bg-gradient-to-l from-midnight to-navy border-white/10"
+        className="relative max-w-2xl max-h-[90vh] overflow-y-auto m-4 border shadow-sm rounded-2xl bg-gradient-to-l from-midnight to-navy border-white/10"
         initial={{ opacity: 0, scale: 0.5 }}
         animate={{ opacity: 1, scale: 1 }}
       >
@@ -24,9 +26,12 @@ const ProjectDetails = ({
         <img src={image} alt={title} className="w-full rounded-t-2xl" />
         <div className="p-5">
           <h5 className="mb-2 text-2xl font-bold text-white">{title}</h5>
+          {subtitle && (
+            <p className="mb-3 text-sm font-medium text-sand">{subtitle}</p>
+          )}
           <p className="mb-3 font-normal text-neutral-400">{description}</p>
           {subDescription.map((subDesc, index) => (
-            <p className="mb-3 font-normal text-neutral-400">{subDesc}</p>
+            <p key={index} className="mb-3 font-normal text-neutral-400">{subDesc}</p>
           ))}
           <div className="flex items-center justify-between mt-4">
             <div className="flex gap-3">
@@ -39,19 +44,36 @@ const ProjectDetails = ({
                 />
               ))}
             </div>
-            <a
-              href={href}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-1 font-medium cursor-pointer hover-animation"
-            >
-             View Project
-             <img
-                 src="/assets/arrow-up.svg"
-                 className="size-4"
-                alt="Arrow"
-             />
-            </a>
+            <div className="flex flex-wrap items-center gap-4">
+              {liveHref && (
+                <a
+                  href={liveHref}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1 font-medium cursor-pointer hover-animation"
+                >
+                  Live Demo
+                  <img
+                    src="/assets/arrow-up.svg"
+                    className="size-4"
+                    alt="Arrow"
+                  />
+                </a>
+              )}
+              <a
+                href={href}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1 font-medium cursor-pointer hover-animation"
+              >
+                {liveHref ? "GitHub" : "View Project"}
+                <img
+                  src="/assets/arrow-up.svg"
+                  className="size-4"
+                  alt="Arrow"
+                />
+              </a>
+            </div>
           </div>
         </div>
       </motion.div>

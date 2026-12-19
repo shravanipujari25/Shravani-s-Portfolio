@@ -1,6 +1,34 @@
 export const myProjects = [
  {
   id: 1,
+  title: "PlanIt",
+  subtitle: "Full-Stack Productivity & Team Collaboration Platform",
+  description:
+    "PlanIt is a full-stack productivity and team collaboration platform designed to help individuals and teams organize tasks, manage deadlines and improve productivity through an interactive and gamified experience. It combines secure authentication, collaborative project management, real-time notifications and personalized productivity tools within a unified platform.",
+  subDescription: [
+    "Personal task creation, editing, deletion and completion.",
+    "Task prioritization, deadline management, search and filtering.",
+    "Team collaboration and email-based member invitations.",
+    "Interactive productivity dashboard.",
+    "Calendar-based task scheduling.",
+    "Pomodoro focus timer.",
+    "Gamified productivity analytics and achievement tracking.",
+    "Real-time notifications using Server-Sent Events (SSE).",
+    "Personalized character avatars and profile management.",
+    "Secure JWT authentication and refresh token rotation.",
+    "Email-based password recovery and secure password changes.",
+    "User-level data isolation and ownership validation.",
+    "RESTful APIs with rate limiting, CSRF protection and structured logging.",
+    "Single-server architecture integrating React and Express.",
+    "Tech Stack: React.js, Vite, Tailwind CSS, Motion, Node.js, Express.js, MongoDB Atlas, Mongoose, JWT, Nodemailer, Brevo, Zod, Pino, Server-Sent Events (SSE), Render."
+  ],
+  href: "https://github.com/shravanipujari25/PlanIt.git",
+  liveHref: "https://planit-c0yl.onrender.com/",
+  image: "/assets/projects/planit.png",
+  tags: [],
+},
+ {
+  id: 2,
   title: "RescueLink",
   description:
     "An AI-powered disaster management platform that enables real-time emergency response and coordination.",
@@ -19,7 +47,7 @@ export const myProjects = [
  
 },
   {
-  id: 2,
+  id: 3,
   title: "Version Control System",
   description:
     "A Git-inspired version control system developed using Node.js.",
@@ -36,7 +64,7 @@ export const myProjects = [
   ],
 },
   {
-  id: 3,
+  id: 4,
   title: "VidStream Backend",
   description:
     "A secure backend for a video streaming platform with authentication and media management.",
@@ -52,7 +80,7 @@ export const myProjects = [
   ],
 },
   {
-  id: 4,
+  id: 5,
   title: "TickResell",
   description:
     "A ticket resale marketplace that enables users to securely buy and sell event tickets through a scalable backend system.",
