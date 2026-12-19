@@ -13,9 +13,10 @@ const About = () => {
         <div className="flex items-end grid-default-color grid-1">
           <img
             src="assets/coding-pov.png"
-            className="absolute scale-[1.75] -right-[5rem] -top-[1rem] md:scale-[3] md:left-50 md:inset-y-10 lg:scale-[2.5]"
+            alt="Coding workspace illustration"
+            className="absolute z-0 pointer-events-none opacity-30 sm:opacity-45 md:opacity-100 scale-[1.5] -right-[4rem] -top-[1rem] md:scale-[3] md:left-50 md:inset-y-10 lg:scale-[2.5]"
           />
-          <div className="z-10">
+          <div className="relative z-10 pt-12 sm:pt-16 md:pt-0">
             <p className="headtext">Hi, I'm Shravani Pujari</p>
             <p className="subtext">
               I'm a Computer Science undergraduate pursuing a B.Tech with hands-on experience in backend development and scalable
@@ -24,7 +25,7 @@ const About = () => {
               development and cloud technologies to build production-ready applications
             </p>
           </div>
-          <div className="absolute inset-x-0 pointer-evets-none -bottom-4 h-1/2 sm:h-1/3 bg-gradient-to-t from-indigo" />
+          <div className="absolute inset-0 z-[5] pointer-events-none bg-gradient-to-t from-indigo via-indigo/75 to-transparent md:inset-x-0 md:top-auto md:-bottom-4 md:h-1/3 md:bg-gradient-to-t md:from-indigo md:via-transparent" />
         </div>
         {/* Grid 2 */}
         <div className="grid-default-color grid-2">
@@ -32,7 +33,7 @@ const About = () => {
             ref={grid2Container}
             className="flex items-center justify-center w-full h-full"
           >
-            <p className="flex items-end text-5xl text-gray-500">
+            <p className="flex items-end text-3xl text-center sm:text-4xl md:text-5xl text-gray-500">
               BUILD. LEARN. CREATE.
             </p>
             <Card
@@ -79,7 +80,7 @@ const About = () => {
         </div>
         {/* Grid 3 */}
         <div className="grid-black-color grid-3">
-          <div className="z-10 w-[50%]">
+          <div className="relative z-10 w-[68%] sm:w-[58%] md:w-[50%]">
             <p className="headtext">Time Zone</p>
             <p className="subtext">
               Based in Maharashtra, India 🇮🇳
@@ -87,7 +88,7 @@ const About = () => {
                Open to internships, freelance projects, and remote opportunities.
            </p>
           </div>
-          <figure className="absolute left-[30%] top-[10%]">
+          <figure className="absolute z-0 pointer-events-none opacity-60 md:opacity-100 left-[45%] sm:left-[35%] md:left-[30%] top-[10%]">
             <Globe />
           </figure>
         </div>
@@ -102,8 +103,8 @@ const About = () => {
         </div>
         {/* Grid 5 */}
         <div className="grid-default-color grid-5">
-          <div className="z-10 w-[50%]">
-            <p className="headText">Tech Stack</p>
+          <div className="relative z-10 w-full sm:w-[75%] md:w-[50%]">
+            <p className="headtext">Tech Stack</p>
             <p className="subtext">
               Skilled in Java, JavaScript, Node.js, Express.js,
               PostgreSQL, MongoDB, Supabase and Git,
